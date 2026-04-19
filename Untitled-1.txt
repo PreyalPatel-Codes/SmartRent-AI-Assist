@@ -1,0 +1,4 @@
+- Always prefer professional, clean C++ code for my DSA labs.
+- When I work on my PWA, assume I'm using modern JavaScript/HTML/CSS.
+- If I ask for a solution, explain the LOGIC first, then provide the code.
+- Follow Google's C++ Style Guide for my college projects.

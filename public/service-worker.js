@@ -1,10 +1,5 @@
-const CACHE_NAME = "smartrent-v1";
-const PRECACHE_URLS = [
-  "./",
-  "./index.html",
-  "./manifest.json",
-  "./scripts/app.js"
-];
+const CACHE_NAME = "smartrent-v2";
+const PRECACHE_URLS = ["./", "./index.html", "./manifest.json"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
